@@ -9,9 +9,10 @@ Each folder is one piece: the script that makes it, and a short README on how it
 | | Project | What it is | Stack |
 |---|---|---|---|
 | <img src="rose/preview/poster.jpg" width="120" alt="Rose made of the word أحبك"> | [rose](rose/) | أحبك — a 3D rose made of "I love you" in Arabic | Python, NumPy, Numba |
+| <img src="black-hole/preview/cover.jpg" width="120" alt="Black hole with a glowing disk bent over its top"> | [black-hole](black-hole/) | A black hole ray-traced in C: light bent by gravity | C, Python |
 
 More soon.
 
 ## License
 
-Code under the [MIT License](LICENSE). Fonts keep their own license (SIL Open Font License 1.1, see each project's `fonts/OFL.txt`).
+Code under the [MIT License](LICENSE). Fonts keep their own license (SIL Open Font License 1.1, see the `fonts/OFL.txt` next to them).
